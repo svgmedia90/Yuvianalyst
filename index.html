@@ -1,0 +1,476 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Yuvi Shekhawat | Premium Cricket Analysis</title>
+<meta name="description" content="Cricket match previews, player insights and expert-style cricket analysis by Yuvi Shekhawat.">
+<meta name="theme-color" content="#080808">
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --gold: #e9bd65;
+    --dark: #080808;
+    --muted: #a5a5a5;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: #080808;
+    color: white;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background:
+        radial-gradient(ellipse at 50% 0%, #57401c55, transparent 55%),
+        radial-gradient(ellipse at 100% 80%, #33250d44, transparent 45%),
+        #080808;
+}
+
+header {
+    max-width: 1100px;
+    margin: auto;
+    padding: 22px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ffffff12;
+}
+
+.brand {
+    font-size: 15px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: var(--gold);
+}
+
+.header-tag {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: var(--muted);
+}
+
+.hero {
+    max-width: 850px;
+    margin: auto;
+    padding: 48px 22px 30px;
+    text-align: center;
+    animation: entrance 0.9s ease;
+}
+
+.logo {
+    width: 116px;
+    height: 116px;
+    margin: 0 auto 26px;
+    border: 2px solid var(--gold);
+    border-radius: 50%;
+    background: linear-gradient(145deg, #29231a, #080808);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 46px;
+    font-weight: 900;
+    letter-spacing: -5px;
+    padding-right: 5px;
+    color: var(--gold);
+    box-shadow: 0 0 45px #e9bd6525;
+}
+
+.eyebrow {
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: var(--gold);
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: clamp(35px, 8vw, 76px);
+    line-height: 1.08;
+    font-weight: 900;
+    letter-spacing: -1.5px;
+    background: linear-gradient(
+        110deg, #fff1c9, #d3a347, #fff1c9
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.subtitle {
+    font-size: clamp(12px, 3vw, 16px);
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin: 17px 0;
+}
+
+.description {
+    max-width: 500px;
+    margin: 18px auto 28px;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.join-card {
+    max-width: 450px;
+    margin: auto;
+    padding: 26px 22px;
+    border: 1px solid #e9bd6540;
+    border-radius: 22px;
+    background: linear-gradient(145deg, #191713, #101010);
+    box-shadow: 0 20px 60px #0008;
+}
+
+.community {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 2.5px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.timer-label {
+    font-size: 11px;
+    color: var(--muted);
+    letter-spacing: 2px;
+}
+
+.timer {
+    font-size: 52px;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    margin: 9px 0 15px;
+}
+
+.progress {
+    height: 4px;
+    background: #ffffff10;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 24px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, #a87b30, #ffe5a2);
+    transition: width 1s linear;
+}
+
+.telegram-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 19px 20px;
+    border-radius: 12px;
+    text-decoration: none;
+    background: linear-gradient(110deg, #f8dfa0, #c69540);
+    color: #100c04;
+    font-size: 17px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.telegram-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 35px #e9bd6545;
+}
+
+.telegram-btn.ready {
+    animation: glow 1.8s infinite;
+}
+
+.telegram-btn svg {
+    width: 23px;
+    height: 23px;
+    fill: currentColor;
+}
+
+.join-note {
+    font-size: 10px;
+    color: #a5a5a5;
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+.features {
+    max-width: 900px;
+    margin: 22px auto;
+    padding: 0 22px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.feature {
+    border: 1px solid #ffffff12;
+    border-radius: 15px;
+    padding: 23px 15px;
+    text-align: center;
+    background: #ffffff03;
+}
+
+.feature-icon {
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.feature h3 {
+    font-size: 12px;
+    color: var(--gold);
+    margin-bottom: 8px;
+}
+
+.feature p {
+    font-size: 10px;
+    line-height: 1.7;
+    color: var(--muted);
+}
+
+footer {
+    max-width: 900px;
+    margin: 35px auto 0;
+    padding: 25px 24px;
+    text-align: center;
+    border-top: 1px solid #ffffff12;
+    color: #888;
+    font-size: 10px;
+    line-height: 1.9;
+}
+
+footer strong {
+    color: var(--gold);
+    letter-spacing: 2px;
+}
+
+@keyframes entrance {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes glow {
+    0%, 100% {
+        box-shadow: 0 0 10px #e9bd6520;
+    }
+    50% {
+        box-shadow: 0 0 30px #e9bd6570;
+    }
+}
+
+@media (max-width: 500px) {
+    header {
+        padding: 18px;
+    }
+
+    .hero {
+        padding-top: 32px;
+    }
+
+    .features {
+        gap: 7px;
+        padding: 0 15px;
+    }
+
+    .feature {
+        padding: 18px 7px;
+    }
+
+    .feature h3 {
+        font-size: 10px;
+    }
+
+    .feature p {
+        font-size: 9px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="brand">YS.</div>
+    <div class="header-tag">CRICKET • ANALYSIS</div>
+</header>
+
+<main>
+
+<section class="hero">
+
+    <div class="logo">YS</div>
+
+    <div class="eyebrow">
+        THE GAME. THE INSIGHT.
+    </div>
+
+    <h1>YUVI<br>SHEKHAWAT</h1>
+
+    <div class="subtitle">
+        CRICKET ANALYSIS
+    </div>
+
+    <p class="description">
+        Beyond the scoreboard. Explore match previews,
+        player performance, pitch reports and
+        in-depth cricket insights.
+    </p>
+
+    <div class="join-card">
+
+        <div class="community">
+            TELEGRAM COMMUNITY
+        </div>
+
+        <div class="timer-label" id="timerLabel">
+            COMMUNITY SPOTLIGHT IN
+        </div>
+
+        <div class="timer" id="timer">
+            00:30
+        </div>
+
+        <div class="progress">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+
+        <a
+            href="https://t.me/+kPXGe_X7_jo4NmVl"
+            class="telegram-btn"
+            id="joinButton"
+            target="_blank"
+            rel="noopener noreferrer">
+
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M21.8 2.5 2.7 9.9c-1.3.5-1.3 1.2-.2 1.5l4.9 1.5 1.9 5.9c.2.7.1 1 .8 1 .5 0 .7-.2 1-.5l2.4-2.3 5 3.7c.9.5 1.5.2 1.7-.9l3.2-15.1c.3-1.3-.5-1.9-1.6-1.5zM9.2 12.6l10.4-6.5c.5-.3.9-.1.5.2l-8.6 7.8-.3 3.4-2-4.9z"/>
+            </svg>
+
+            JOIN NOW
+
+        </a>
+
+        <div class="join-note">
+            Connect directly on Telegram
+        </div>
+
+    </div>
+
+</section>
+
+<section class="features">
+
+    <div class="feature">
+        <div class="feature-icon">🏏</div>
+        <h3>MATCH PREVIEWS</h3>
+        <p>Pre-match cricket insights</p>
+    </div>
+
+    <div class="feature">
+        <div class="feature-icon">📊</div>
+        <h3>PLAYER ANALYSIS</h3>
+        <p>Performance and statistics</p>
+    </div>
+
+    <div class="feature">
+        <div class="feature-icon">🏟️</div>
+        <h3>PITCH REPORTS</h3>
+        <p>Venue and playing conditions</p>
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+
+    <strong>YUVI SHEKHAWAT</strong>
+
+    <p>
+        Cricket analysis for informational and
+        entertainment purposes only.
+        Match outcomes are not guaranteed.
+        No betting or wagering services.
+    </p>
+
+    <p>
+        &copy; <span id="year"></span>
+        Yuvi Shekhawat. All Rights Reserved.
+    </p>
+
+</footer>
+
+<script>
+
+const duration = 30;
+const endTime = Date.now() + duration * 1000;
+
+const timer = document.getElementById("timer");
+const progress = document.getElementById("progressBar");
+const joinButton = document.getElementById("joinButton");
+const timerLabel = document.getElementById("timerLabel");
+
+function updateTimer() {
+
+    const remaining = Math.max(
+        0,
+        Math.ceil((endTime - Date.now()) / 1000)
+    );
+
+    timer.textContent =
+        "00:" + String(remaining).padStart(2, "0");
+
+    progress.style.width =
+        (remaining / duration * 100) + "%";
+
+    if (remaining === 0) {
+        clearInterval(countdown);
+        timerLabel.textContent = "EXPLORE OUR COMMUNITY";
+        joinButton.classList.add("ready");
+    }
+
+}
+
+const countdown = setInterval(updateTimer, 250);
+
+updateTimer();
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
